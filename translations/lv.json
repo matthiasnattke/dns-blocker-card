@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS filtra slēdzis",
+  "Title": "Virsraksts",
+  "Compact view": "Kompakts skats",
+  "Length of the pause in minutes": "Pauzes ilgums minūtēs",
+  "Script for the pause": "Pauzes skripts",
+  "Only for AdGuard Home, which has no pause of its own": "Tikai AdGuard Home, kam nav savas pauzes",
+  "Further switches": "Citi slēdži",
+  "Choose entities yourself": "Izvēlēties entītijas pašam",
+  "Queries": "Pieprasījumi",
+  "Blocked": "Bloķēti",
+  "Share blocked": "Bloķētā daļa",
+  "Response time": "Atbildes laiks",
+  "DNS filter": "DNS filtrs",
+  "Protection is on": "Aizsardzība ir ieslēgta",
+  "Protection is off": "Aizsardzība ir izslēgta",
+  "not available": "nav pieejams",
+  "Pause for {0} minutes": "Pauze uz {0} minūtēm",
+  "Switch off": "Izslēgt",
+  "Switch on": "Ieslēgt",
+  "Last 24 hours": "Pēdējās 24 stundas",
+  "Loading …": "Ielāde …"
+}

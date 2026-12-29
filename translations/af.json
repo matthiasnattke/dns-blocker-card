@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Skakelaar van die DNS-filter",
+  "Title": "Titel",
+  "Compact view": "Kompakte aansig",
+  "Length of the pause in minutes": "Duur van die pouse in minute",
+  "Script for the pause": "Skrip vir die pouse",
+  "Only for AdGuard Home, which has no pause of its own": "Slegs vir AdGuard Home, wat geen eie pouse het nie",
+  "Further switches": "Verdere skakelaars",
+  "Choose entities yourself": "Kies entiteite self",
+  "Queries": "Navrae",
+  "Blocked": "Geblokkeer",
+  "Share blocked": "Aandeel geblokkeer",
+  "Response time": "Reaksietyd",
+  "DNS filter": "DNS-filter",
+  "Protection is on": "Beskerming is aan",
+  "Protection is off": "Beskerming is af",
+  "not available": "nie beskikbaar nie",
+  "Pause for {0} minutes": "Onderbreek vir {0} minute",
+  "Switch off": "Skakel af",
+  "Switch on": "Skakel aan",
+  "Last 24 hours": "Laaste 24 uur",
+  "Loading …": "Laai tans …"
+}

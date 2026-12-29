@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Çelësi i filtrit DNS",
+  "Title": "Titulli",
+  "Compact view": "Pamje kompakte",
+  "Length of the pause in minutes": "Kohëzgjatja e pauzës në minuta",
+  "Script for the pause": "Skripti për pauzën",
+  "Only for AdGuard Home, which has no pause of its own": "Vetëm për AdGuard Home, që nuk ka pauzë të vetën",
+  "Further switches": "Çelësa të tjerë",
+  "Choose entities yourself": "Zgjidhni vetë entitetet",
+  "Queries": "Kërkesa",
+  "Blocked": "Të bllokuara",
+  "Share blocked": "Pjesa e bllokuar",
+  "Response time": "Koha e përgjigjes",
+  "DNS filter": "Filtri DNS",
+  "Protection is on": "Mbrojtja është ndezur",
+  "Protection is off": "Mbrojtja është fikur",
+  "not available": "i padisponueshëm",
+  "Pause for {0} minutes": "Pauzë për {0} minuta",
+  "Switch off": "Fike",
+  "Switch on": "Ndize",
+  "Last 24 hours": "24 orët e fundit",
+  "Loading …": "Po ngarkohet …"
+}

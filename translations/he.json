@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "המתג של מסנן ה-DNS",
+  "Title": "כותרת",
+  "Compact view": "תצוגה קומפקטית",
+  "Length of the pause in minutes": "משך ההשהיה בדקות",
+  "Script for the pause": "סקריפט להשהיה",
+  "Only for AdGuard Home, which has no pause of its own": "רק עבור AdGuard Home, שאין לו השהיה משלו",
+  "Further switches": "מתגים נוספים",
+  "Choose entities yourself": "בחירת ישויות ידנית",
+  "Queries": "שאילתות",
+  "Blocked": "נחסמו",
+  "Share blocked": "שיעור החסימה",
+  "Response time": "זמן תגובה",
+  "DNS filter": "מסנן DNS",
+  "Protection is on": "ההגנה פועלת",
+  "Protection is off": "ההגנה כבויה",
+  "not available": "לא זמין",
+  "Pause for {0} minutes": "השהיה ל-{0} דקות",
+  "Switch off": "כיבוי",
+  "Switch on": "הפעלה",
+  "Last 24 hours": "24 השעות האחרונות",
+  "Loading …": "בטעינה …"
+}

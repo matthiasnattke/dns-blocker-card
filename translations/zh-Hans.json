@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS 过滤器的开关",
+  "Title": "标题",
+  "Compact view": "紧凑视图",
+  "Length of the pause in minutes": "暂停时长（分钟）",
+  "Script for the pause": "用于暂停的脚本",
+  "Only for AdGuard Home, which has no pause of its own": "仅用于没有自带暂停功能的 AdGuard Home",
+  "Further switches": "其他开关",
+  "Choose entities yourself": "自行选择实体",
+  "Queries": "查询",
+  "Blocked": "已拦截",
+  "Share blocked": "拦截比例",
+  "Response time": "响应时间",
+  "DNS filter": "DNS 过滤器",
+  "Protection is on": "保护已开启",
+  "Protection is off": "保护已关闭",
+  "not available": "不可用",
+  "Pause for {0} minutes": "暂停 {0} 分钟",
+  "Switch off": "关闭保护",
+  "Switch on": "开启保护",
+  "Last 24 hours": "过去 24 小时",
+  "Loading …": "正在加载 …"
+}

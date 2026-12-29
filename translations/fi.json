@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS-suodattimen kytkin",
+  "Title": "Otsikko",
+  "Compact view": "Tiivis näkymä",
+  "Length of the pause in minutes": "Tauon pituus minuutteina",
+  "Script for the pause": "Tauon skripti",
+  "Only for AdGuard Home, which has no pause of its own": "Vain AdGuard Homelle, jossa ei ole omaa taukoa",
+  "Further switches": "Muut kytkimet",
+  "Choose entities yourself": "Valitse entiteetit itse",
+  "Queries": "Kyselyt",
+  "Blocked": "Estetty",
+  "Share blocked": "Estettyjen osuus",
+  "Response time": "Vastausaika",
+  "DNS filter": "DNS-suodatin",
+  "Protection is on": "Suojaus on päällä",
+  "Protection is off": "Suojaus on pois päältä",
+  "not available": "ei käytettävissä",
+  "Pause for {0} minutes": "Tauko {0} minuuttia",
+  "Switch off": "Kytke pois",
+  "Switch on": "Kytke päälle",
+  "Last 24 hours": "Viimeiset 24 tuntia",
+  "Loading …": "Ladataan …"
+}

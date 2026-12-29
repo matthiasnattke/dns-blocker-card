@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "مفتاح مرشح DNS",
+  "Title": "العنوان",
+  "Compact view": "عرض مضغوط",
+  "Length of the pause in minutes": "مدة الإيقاف المؤقت بالدقائق",
+  "Script for the pause": "سكربت الإيقاف المؤقت",
+  "Only for AdGuard Home, which has no pause of its own": "فقط لـ AdGuard Home الذي لا يملك إيقافًا مؤقتًا خاصًا به",
+  "Further switches": "مفاتيح أخرى",
+  "Choose entities yourself": "اختيار الكيانات يدويًا",
+  "Queries": "الاستعلامات",
+  "Blocked": "المحظورة",
+  "Share blocked": "نسبة المحظور",
+  "Response time": "زمن الاستجابة",
+  "DNS filter": "مرشح DNS",
+  "Protection is on": "الحماية مفعلة",
+  "Protection is off": "الحماية متوقفة",
+  "not available": "غير متاح",
+  "Pause for {0} minutes": "إيقاف مؤقت لمدة {0} دقيقة",
+  "Switch off": "إيقاف",
+  "Switch on": "تشغيل",
+  "Last 24 hours": "آخر 24 ساعة",
+  "Loading …": "جارٍ التحميل …"
+}

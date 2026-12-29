@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Переключатель фильтра DNS",
+  "Title": "Заголовок",
+  "Compact view": "Компактный вид",
+  "Length of the pause in minutes": "Длительность паузы в минутах",
+  "Script for the pause": "Скрипт для паузы",
+  "Only for AdGuard Home, which has no pause of its own": "Только для AdGuard Home, у которого нет своей паузы",
+  "Further switches": "Другие переключатели",
+  "Choose entities yourself": "Выбрать объекты вручную",
+  "Queries": "Запросы",
+  "Blocked": "Заблокировано",
+  "Share blocked": "Доля заблокированных",
+  "Response time": "Время ответа",
+  "DNS filter": "Фильтр DNS",
+  "Protection is on": "Защита включена",
+  "Protection is off": "Защита выключена",
+  "not available": "недоступен",
+  "Pause for {0} minutes": "Пауза на {0} мин",
+  "Switch off": "Выключить",
+  "Switch on": "Включить",
+  "Last 24 hours": "Последние 24 часа",
+  "Loading …": "Загрузка …"
+}

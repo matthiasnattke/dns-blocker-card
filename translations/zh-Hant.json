@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS 過濾器的開關",
+  "Title": "標題",
+  "Compact view": "精簡檢視",
+  "Length of the pause in minutes": "暫停時間（分鐘）",
+  "Script for the pause": "用於暫停的指令碼",
+  "Only for AdGuard Home, which has no pause of its own": "僅用於沒有內建暫停功能的 AdGuard Home",
+  "Further switches": "其他開關",
+  "Choose entities yourself": "自行選擇實體",
+  "Queries": "查詢",
+  "Blocked": "已封鎖",
+  "Share blocked": "封鎖比例",
+  "Response time": "回應時間",
+  "DNS filter": "DNS 過濾器",
+  "Protection is on": "保護已開啟",
+  "Protection is off": "保護已關閉",
+  "not available": "無法使用",
+  "Pause for {0} minutes": "暫停 {0} 分鐘",
+  "Switch off": "關閉保護",
+  "Switch on": "開啟保護",
+  "Last 24 hours": "過去 24 小時",
+  "Loading …": "正在載入 …"
+}

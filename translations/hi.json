@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS फ़िल्टर का स्विच",
+  "Title": "शीर्षक",
+  "Compact view": "संक्षिप्त दृश्य",
+  "Length of the pause in minutes": "विराम की अवधि मिनटों में",
+  "Script for the pause": "विराम के लिए स्क्रिप्ट",
+  "Only for AdGuard Home, which has no pause of its own": "केवल AdGuard Home के लिए, जिसमें अपना विराम नहीं है",
+  "Further switches": "अन्य स्विच",
+  "Choose entities yourself": "एंटिटी स्वयं चुनें",
+  "Queries": "क्वेरी",
+  "Blocked": "अवरुद्ध",
+  "Share blocked": "अवरुद्ध हिस्सा",
+  "Response time": "प्रतिक्रिया समय",
+  "DNS filter": "DNS फ़िल्टर",
+  "Protection is on": "सुरक्षा चालू है",
+  "Protection is off": "सुरक्षा बंद है",
+  "not available": "उपलब्ध नहीं",
+  "Pause for {0} minutes": "{0} मिनट के लिए रोकें",
+  "Switch off": "बंद करें",
+  "Switch on": "चालू करें",
+  "Last 24 hours": "पिछले 24 घंटे",
+  "Loading …": "लोड हो रहा है …"
+}

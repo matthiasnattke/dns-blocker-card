@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS ఫిల్టర్ స్విచ్",
+  "Title": "శీర్షిక",
+  "Compact view": "సంక్షిప్త వీక్షణ",
+  "Length of the pause in minutes": "విరామం నిడివి (నిమిషాలు)",
+  "Script for the pause": "విరామం కోసం స్క్రిప్ట్",
+  "Only for AdGuard Home, which has no pause of its own": "సొంత విరామం లేని AdGuard Homeకు మాత్రమే",
+  "Further switches": "ఇతర స్విచ్‌లు",
+  "Choose entities yourself": "ఎంటిటీలను మీరే ఎంచుకోండి",
+  "Queries": "ప్రశ్నలు",
+  "Blocked": "నిరోధించినవి",
+  "Share blocked": "నిరోధించిన వాటా",
+  "Response time": "స్పందన సమయం",
+  "DNS filter": "DNS ఫిల్టర్",
+  "Protection is on": "రక్షణ ఆన్‌లో ఉంది",
+  "Protection is off": "రక్షణ ఆఫ్‌లో ఉంది",
+  "not available": "అందుబాటులో లేదు",
+  "Pause for {0} minutes": "{0} నిమిషాలు ఆపు",
+  "Switch off": "ఆఫ్ చేయి",
+  "Switch on": "ఆన్ చేయి",
+  "Last 24 hours": "గత 24 గంటలు",
+  "Loading …": "లోడ్ అవుతోంది …"
+}

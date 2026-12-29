@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS فلٹر کا سوئچ",
+  "Title": "عنوان",
+  "Compact view": "مختصر منظر",
+  "Length of the pause in minutes": "وقفے کا دورانیہ منٹوں میں",
+  "Script for the pause": "وقفے کا اسکرپٹ",
+  "Only for AdGuard Home, which has no pause of its own": "صرف AdGuard Home کے لیے، جس کا اپنا وقفہ نہیں",
+  "Further switches": "مزید سوئچ",
+  "Choose entities yourself": "اینٹٹیاں خود چنیں",
+  "Queries": "درخواستیں",
+  "Blocked": "روکی گئیں",
+  "Share blocked": "روکا گیا حصہ",
+  "Response time": "جواب کا وقت",
+  "DNS filter": "DNS فلٹر",
+  "Protection is on": "تحفظ چالو ہے",
+  "Protection is off": "تحفظ بند ہے",
+  "not available": "دستیاب نہیں",
+  "Pause for {0} minutes": "{0} منٹ کے لیے روکیں",
+  "Switch off": "بند کریں",
+  "Switch on": "چالو کریں",
+  "Last 24 hours": "پچھلے 24 گھنٹے",
+  "Loading …": "لوڈ ہو رہا ہے …"
+}

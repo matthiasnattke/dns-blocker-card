@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Comutatorul filtrului DNS",
+  "Title": "Titlu",
+  "Compact view": "Vizualizare compactă",
+  "Length of the pause in minutes": "Durata pauzei în minute",
+  "Script for the pause": "Script pentru pauză",
+  "Only for AdGuard Home, which has no pause of its own": "Doar pentru AdGuard Home, care nu are pauză proprie",
+  "Further switches": "Alte comutatoare",
+  "Choose entities yourself": "Alege entitățile manual",
+  "Queries": "Interogări",
+  "Blocked": "Blocate",
+  "Share blocked": "Procent blocat",
+  "Response time": "Timp de răspuns",
+  "DNS filter": "Filtru DNS",
+  "Protection is on": "Protecția este pornită",
+  "Protection is off": "Protecția este oprită",
+  "not available": "indisponibil",
+  "Pause for {0} minutes": "Pauză de {0} minute",
+  "Switch off": "Oprește",
+  "Switch on": "Pornește",
+  "Last 24 hours": "Ultimele 24 de ore",
+  "Loading …": "Se încarcă …"
+}

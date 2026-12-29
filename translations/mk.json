@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Прекинувач на DNS филтерот",
+  "Title": "Наслов",
+  "Compact view": "Збиен приказ",
+  "Length of the pause in minutes": "Траење на паузата во минути",
+  "Script for the pause": "Скрипта за паузата",
+  "Only for AdGuard Home, which has no pause of its own": "Само за AdGuard Home, кој нема сопствена пауза",
+  "Further switches": "Други прекинувачи",
+  "Choose entities yourself": "Сами изберете ентитети",
+  "Queries": "Барања",
+  "Blocked": "Блокирани",
+  "Share blocked": "Удел на блокирани",
+  "Response time": "Време на одговор",
+  "DNS filter": "DNS филтер",
+  "Protection is on": "Заштитата е вклучена",
+  "Protection is off": "Заштитата е исклучена",
+  "not available": "недостапно",
+  "Pause for {0} minutes": "Пауза од {0} минути",
+  "Switch off": "Исклучи",
+  "Switch on": "Вклучи",
+  "Last 24 hours": "Последни 24 часа",
+  "Loading …": "Се вчитува …"
+}

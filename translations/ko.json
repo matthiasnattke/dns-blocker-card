@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS 필터 스위치",
+  "Title": "제목",
+  "Compact view": "간단히 보기",
+  "Length of the pause in minutes": "일시 중지 시간(분)",
+  "Script for the pause": "일시 중지용 스크립트",
+  "Only for AdGuard Home, which has no pause of its own": "자체 일시 중지 기능이 없는 AdGuard Home 전용",
+  "Further switches": "다른 스위치",
+  "Choose entities yourself": "엔티티 직접 선택",
+  "Queries": "질의",
+  "Blocked": "차단됨",
+  "Share blocked": "차단 비율",
+  "Response time": "응답 시간",
+  "DNS filter": "DNS 필터",
+  "Protection is on": "보호가 켜져 있습니다",
+  "Protection is off": "보호가 꺼져 있습니다",
+  "not available": "사용할 수 없음",
+  "Pause for {0} minutes": "{0}분간 일시 중지",
+  "Switch off": "끄기",
+  "Switch on": "켜기",
+  "Last 24 hours": "지난 24시간",
+  "Loading …": "불러오는 중 …"
+}

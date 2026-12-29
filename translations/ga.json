@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Lasc an scagaire DNS",
+  "Title": "Teideal",
+  "Compact view": "Amharc dlúth",
+  "Length of the pause in minutes": "Fad an tsosa i nóiméid",
+  "Script for the pause": "Script don sos",
+  "Only for AdGuard Home, which has no pause of its own": "Le haghaidh AdGuard Home amháin, nach bhfuil a shos féin aige",
+  "Further switches": "Tuilleadh lasc",
+  "Choose entities yourself": "Roghnaigh aonáin tú féin",
+  "Queries": "Iarratais",
+  "Blocked": "Blocáilte",
+  "Share blocked": "Cion blocáilte",
+  "Response time": "Am freagartha",
+  "DNS filter": "Scagaire DNS",
+  "Protection is on": "Tá an chosaint ar siúl",
+  "Protection is off": "Tá an chosaint múchta",
+  "not available": "níl ar fáil",
+  "Pause for {0} minutes": "Sos ar feadh {0} nóiméad",
+  "Switch off": "Múch",
+  "Switch on": "Cas air",
+  "Last 24 hours": "24 uair an chloig seo caite",
+  "Loading …": "Á lódáil …"
+}

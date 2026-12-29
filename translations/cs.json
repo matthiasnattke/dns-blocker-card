@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Přepínač filtru DNS",
+  "Title": "Název karty",
+  "Compact view": "Kompaktní zobrazení",
+  "Length of the pause in minutes": "Délka pauzy v minutách",
+  "Script for the pause": "Skript pro pauzu",
+  "Only for AdGuard Home, which has no pause of its own": "Pouze pro AdGuard Home, který vlastní pauzu nemá",
+  "Further switches": "Další přepínače",
+  "Choose entities yourself": "Vybrat entity ručně",
+  "Queries": "Dotazy",
+  "Blocked": "Blokováno",
+  "Share blocked": "Podíl blokovaných",
+  "Response time": "Doba odezvy",
+  "DNS filter": "Filtr DNS",
+  "Protection is on": "Ochrana je zapnutá",
+  "Protection is off": "Ochrana je vypnutá",
+  "not available": "nedostupný",
+  "Pause for {0} minutes": "Pauza na {0} minut",
+  "Switch off": "Vypnout",
+  "Switch on": "Zapnout",
+  "Last 24 hours": "Posledních 24 hodin",
+  "Loading …": "Načítání …"
+}

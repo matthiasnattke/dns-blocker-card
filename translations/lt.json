@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS filtro jungiklis",
+  "Title": "Pavadinimo eilutė",
+  "Compact view": "Glaustas vaizdas",
+  "Length of the pause in minutes": "Pauzės trukmė minutėmis",
+  "Script for the pause": "Pauzės scenarijus",
+  "Only for AdGuard Home, which has no pause of its own": "Tik AdGuard Home, kuris neturi savo pauzės",
+  "Further switches": "Kiti jungikliai",
+  "Choose entities yourself": "Pasirinkti objektus patiems",
+  "Queries": "Užklausos",
+  "Blocked": "Užblokuota",
+  "Share blocked": "Užblokuota dalis",
+  "Response time": "Atsako laikas",
+  "DNS filter": "DNS filtras",
+  "Protection is on": "Apsauga įjungta",
+  "Protection is off": "Apsauga išjungta",
+  "not available": "nepasiekiamas",
+  "Pause for {0} minutes": "Pristabdyti {0} min.",
+  "Switch off": "Išjungti",
+  "Switch on": "Įjungti",
+  "Last 24 hours": "Paskutinės 24 valandos",
+  "Loading …": "Įkeliama …"
+}

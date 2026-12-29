@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS வடிகட்டியின் சுவிட்ச்",
+  "Title": "தலைப்பு",
+  "Compact view": "சுருக்கமான காட்சி",
+  "Length of the pause in minutes": "இடைநிறுத்த நேரம் (நிமிடங்கள்)",
+  "Script for the pause": "இடைநிறுத்தத்திற்கான ஸ்கிரிப்ட்",
+  "Only for AdGuard Home, which has no pause of its own": "சொந்த இடைநிறுத்தம் இல்லாத AdGuard Home-க்கு மட்டும்",
+  "Further switches": "பிற சுவிட்சுகள்",
+  "Choose entities yourself": "உருப்படிகளை நீங்களே தேர்ந்தெடுக்கவும்",
+  "Queries": "வினவல்கள்",
+  "Blocked": "தடுக்கப்பட்டவை",
+  "Share blocked": "தடுத்த பங்கு",
+  "Response time": "பதில் நேரம்",
+  "DNS filter": "DNS வடிகட்டி",
+  "Protection is on": "பாதுகாப்பு இயங்குகிறது",
+  "Protection is off": "பாதுகாப்பு அணைந்துள்ளது",
+  "not available": "கிடைக்கவில்லை",
+  "Pause for {0} minutes": "{0} நிமிடம் நிறுத்து",
+  "Switch off": "அணை",
+  "Switch on": "இயக்கு",
+  "Last 24 hours": "கடந்த 24 மணி நேரம்",
+  "Loading …": "ஏற்றுகிறது …"
+}

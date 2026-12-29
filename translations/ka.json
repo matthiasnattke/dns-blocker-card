@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS ფილტრის ჩამრთველი",
+  "Title": "სათაური",
+  "Compact view": "კომპაქტური ხედი",
+  "Length of the pause in minutes": "პაუზის ხანგრძლივობა წუთებში",
+  "Script for the pause": "პაუზის სკრიპტი",
+  "Only for AdGuard Home, which has no pause of its own": "მხოლოდ AdGuard Home-ისთვის, რომელსაც საკუთარი პაუზა არ აქვს",
+  "Further switches": "სხვა ჩამრთველები",
+  "Choose entities yourself": "ობიექტების ხელით არჩევა",
+  "Queries": "მოთხოვნები",
+  "Blocked": "დაბლოკილი",
+  "Share blocked": "დაბლოკილი წილი",
+  "Response time": "პასუხის დრო",
+  "DNS filter": "DNS ფილტრი",
+  "Protection is on": "დაცვა ჩართულია",
+  "Protection is off": "დაცვა გამორთულია",
+  "not available": "მიუწვდომელია",
+  "Pause for {0} minutes": "პაუზა {0} წუთით",
+  "Switch off": "გამორთვა",
+  "Switch on": "ჩართვა",
+  "Last 24 hours": "ბოლო 24 საათი",
+  "Loading …": "იტვირთება …"
+}

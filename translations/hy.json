@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS զտիչի անջատիչ",
+  "Title": "Վերնագիր",
+  "Compact view": "Սեղմ տեսք",
+  "Length of the pause in minutes": "Դադարի տևողությունը րոպեներով",
+  "Script for the pause": "Դադարի սկրիպտ",
+  "Only for AdGuard Home, which has no pause of its own": "Միայն AdGuard Home-ի համար, որը սեփական դադար չունի",
+  "Further switches": "Այլ անջատիչներ",
+  "Choose entities yourself": "Ընտրել օբյեկտները ինքնուրույն",
+  "Queries": "Հարցումներ",
+  "Blocked": "Արգելափակված",
+  "Share blocked": "Արգելափակված մաս",
+  "Response time": "Արձագանքի ժամանակ",
+  "DNS filter": "DNS զտիչ",
+  "Protection is on": "Պաշտպանությունը միացված է",
+  "Protection is off": "Պաշտպանությունն անջատված է",
+  "not available": "հասանելի չէ",
+  "Pause for {0} minutes": "Դադար {0} րոպե",
+  "Switch off": "Անջատել",
+  "Switch on": "Միացնել",
+  "Last 24 hours": "Վերջին 24 ժամը",
+  "Loading …": "Բեռնվում է …"
+}

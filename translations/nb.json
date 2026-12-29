@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Bryter for DNS-filteret",
+  "Title": "Tittel",
+  "Compact view": "Kompakt visning",
+  "Length of the pause in minutes": "Pausens lengde i minutter",
+  "Script for the pause": "Skript for pausen",
+  "Only for AdGuard Home, which has no pause of its own": "Bare for AdGuard Home, som ikke har egen pause",
+  "Further switches": "Flere brytere",
+  "Choose entities yourself": "Velg entiteter selv",
+  "Queries": "Forespørsler",
+  "Blocked": "Blokkert",
+  "Share blocked": "Andel blokkert",
+  "Response time": "Svartid",
+  "DNS filter": "DNS-filter",
+  "Protection is on": "Beskyttelsen er på",
+  "Protection is off": "Beskyttelsen er av",
+  "not available": "ikke tilgjengelig",
+  "Pause for {0} minutes": "Pause i {0} minutter",
+  "Switch off": "Slå av",
+  "Switch on": "Slå på",
+  "Last 24 hours": "Siste 24 timer",
+  "Loading …": "Laster …"
+}

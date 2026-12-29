@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS フィルターのスイッチ",
+  "Title": "タイトル",
+  "Compact view": "コンパクト表示",
+  "Length of the pause in minutes": "一時停止の長さ (分)",
+  "Script for the pause": "一時停止用スクリプト",
+  "Only for AdGuard Home, which has no pause of its own": "独自の一時停止がない AdGuard Home 用です",
+  "Further switches": "その他のスイッチ",
+  "Choose entities yourself": "エンティティを自分で選ぶ",
+  "Queries": "クエリ",
+  "Blocked": "ブロック済み",
+  "Share blocked": "ブロック率",
+  "Response time": "応答時間",
+  "DNS filter": "DNS フィルター",
+  "Protection is on": "保護はオンです",
+  "Protection is off": "保護はオフです",
+  "not available": "利用できません",
+  "Pause for {0} minutes": "{0} 分間一時停止",
+  "Switch off": "オフにする",
+  "Switch on": "オンにする",
+  "Last 24 hours": "過去 24 時間",
+  "Loading …": "読み込み中 …"
+}

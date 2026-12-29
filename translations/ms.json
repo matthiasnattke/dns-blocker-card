@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Suis penapis DNS",
+  "Title": "Tajuk",
+  "Compact view": "Paparan padat",
+  "Length of the pause in minutes": "Tempoh jeda dalam minit",
+  "Script for the pause": "Skrip untuk jeda",
+  "Only for AdGuard Home, which has no pause of its own": "Hanya untuk AdGuard Home, yang tiada jeda sendiri",
+  "Further switches": "Suis lain",
+  "Choose entities yourself": "Pilih entiti sendiri",
+  "Queries": "Pertanyaan",
+  "Blocked": "Disekat",
+  "Share blocked": "Bahagian disekat",
+  "Response time": "Masa tindak balas",
+  "DNS filter": "Penapis DNS",
+  "Protection is on": "Perlindungan dihidupkan",
+  "Protection is off": "Perlindungan dimatikan",
+  "not available": "tidak tersedia",
+  "Pause for {0} minutes": "Jeda selama {0} minit",
+  "Switch off": "Matikan",
+  "Switch on": "Hidupkan",
+  "Last 24 hours": "24 jam lepas",
+  "Loading …": "Memuatkan …"
+}

@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS iragazkiaren etengailua",
+  "Title": "Izenburua",
+  "Compact view": "Ikuspegi trinkoa",
+  "Length of the pause in minutes": "Pausaren iraupena minututan",
+  "Script for the pause": "Pausarako scripta",
+  "Only for AdGuard Home, which has no pause of its own": "AdGuard Home-rentzat bakarrik, ez baitu pausa propiorik",
+  "Further switches": "Beste etengailuak",
+  "Choose entities yourself": "Aukeratu entitateak eskuz",
+  "Queries": "Kontsultak",
+  "Blocked": "Blokeatuta",
+  "Share blocked": "Blokeatutako zatia",
+  "Response time": "Erantzun-denbora",
+  "DNS filter": "DNS iragazkia",
+  "Protection is on": "Babesa aktibatuta dago",
+  "Protection is off": "Babesa desaktibatuta dago",
+  "not available": "ez dago erabilgarri",
+  "Pause for {0} minutes": "Pausatu {0} minutuz",
+  "Switch off": "Itzali",
+  "Switch on": "Piztu",
+  "Last 24 hours": "Azken 24 orduak",
+  "Loading …": "Kargatzen …"
+}

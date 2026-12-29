@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Schalter vum DNS-Filter",
+  "Title": "Titel",
+  "Compact view": "Kompakt Usiicht",
+  "Length of the pause in minutes": "Dauer vun der Paus a Minutten",
+  "Script for the pause": "Skript fir d'Paus",
+  "Only for AdGuard Home, which has no pause of its own": "Nëmme fir AdGuard Home, dee keng eege Paus huet",
+  "Further switches": "Weider Schalteren",
+  "Choose entities yourself": "Entitéite selwer wielen",
+  "Queries": "Ufroen",
+  "Blocked": "Blockéiert",
+  "Share blocked": "Undeel blockéiert",
+  "Response time": "Äntwertzäit",
+  "DNS filter": "DNS-Filter",
+  "Protection is on": "De Schutz ass un",
+  "Protection is off": "De Schutz ass aus",
+  "not available": "net disponibel",
+  "Pause for {0} minutes": "{0} Minutte Paus",
+  "Switch off": "Ausschalten",
+  "Switch on": "Uschalten",
+  "Last 24 hours": "Lescht 24 Stonnen",
+  "Loading …": "Gëtt gelueden …"
+}

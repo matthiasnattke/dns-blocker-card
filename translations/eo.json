@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Ŝaltilo de la DNS-filtrilo",
+  "Title": "Titolo",
+  "Compact view": "Kompakta vido",
+  "Length of the pause in minutes": "Daŭro de la paŭzo en minutoj",
+  "Script for the pause": "Skripto por la paŭzo",
+  "Only for AdGuard Home, which has no pause of its own": "Nur por AdGuard Home, kiu ne havas propran paŭzon",
+  "Further switches": "Pliaj ŝaltiloj",
+  "Choose entities yourself": "Elekti entojn mem",
+  "Queries": "Demandoj",
+  "Blocked": "Blokitaj",
+  "Share blocked": "Blokita parto",
+  "Response time": "Respondotempo",
+  "DNS filter": "DNS-filtrilo",
+  "Protection is on": "La protekto estas ŝaltita",
+  "Protection is off": "La protekto estas malŝaltita",
+  "not available": "ne disponebla",
+  "Pause for {0} minutes": "Paŭzi dum {0} minutoj",
+  "Switch off": "Malŝalti",
+  "Switch on": "Ŝalti",
+  "Last 24 hours": "Lastaj 24 horoj",
+  "Loading …": "Ŝargante …"
+}

@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "DNS ഫിൽട്ടറിന്റെ സ്വിച്ച്",
+  "Title": "തലക്കെട്ട്",
+  "Compact view": "ചുരുക്കിയ കാഴ്ച",
+  "Length of the pause in minutes": "ഇടവേളയുടെ ദൈർഘ്യം (മിനിറ്റ്)",
+  "Script for the pause": "ഇടവേളയ്ക്കുള്ള സ്ക്രിപ്റ്റ്",
+  "Only for AdGuard Home, which has no pause of its own": "സ്വന്തം ഇടവേളയില്ലാത്ത AdGuard Home-ന് മാത്രം",
+  "Further switches": "മറ്റ് സ്വിച്ചുകൾ",
+  "Choose entities yourself": "എന്റിറ്റികൾ സ്വയം തിരഞ്ഞെടുക്കുക",
+  "Queries": "അന്വേഷണങ്ങൾ",
+  "Blocked": "തടഞ്ഞവ",
+  "Share blocked": "തടഞ്ഞ ഭാഗം",
+  "Response time": "പ്രതികരണ സമയം",
+  "DNS filter": "DNS ഫിൽട്ടർ",
+  "Protection is on": "സംരക്ഷണം ഓണാണ്",
+  "Protection is off": "സംരക്ഷണം ഓഫാണ്",
+  "not available": "ലഭ്യമല്ല",
+  "Pause for {0} minutes": "{0} മിനിറ്റ് നിർത്തുക",
+  "Switch off": "ഓഫാക്കുക",
+  "Switch on": "ഓണാക്കുക",
+  "Last 24 hours": "കഴിഞ്ഞ 24 മണിക്കൂർ",
+  "Loading …": "ലോഡ് ചെയ്യുന്നു …"
+}

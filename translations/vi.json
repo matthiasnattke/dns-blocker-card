@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Công tắc của bộ lọc DNS",
+  "Title": "Tiêu đề",
+  "Compact view": "Hiển thị gọn",
+  "Length of the pause in minutes": "Thời gian tạm dừng (phút)",
+  "Script for the pause": "Tập lệnh tạm dừng",
+  "Only for AdGuard Home, which has no pause of its own": "Chỉ dành cho AdGuard Home, vốn không có chức năng tạm dừng riêng",
+  "Further switches": "Công tắc khác",
+  "Choose entities yourself": "Tự chọn thực thể",
+  "Queries": "Truy vấn",
+  "Blocked": "Đã chặn",
+  "Share blocked": "Tỷ lệ chặn",
+  "Response time": "Thời gian phản hồi",
+  "DNS filter": "Bộ lọc DNS",
+  "Protection is on": "Đang bật bảo vệ",
+  "Protection is off": "Đang tắt bảo vệ",
+  "not available": "không khả dụng",
+  "Pause for {0} minutes": "Tạm dừng {0} phút",
+  "Switch off": "Tắt",
+  "Switch on": "Bật",
+  "Last 24 hours": "24 giờ qua",
+  "Loading …": "Đang tải …"
+}

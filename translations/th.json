@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "สวิตช์ของตัวกรอง DNS",
+  "Title": "หัวเรื่อง",
+  "Compact view": "มุมมองกะทัดรัด",
+  "Length of the pause in minutes": "ระยะเวลาหยุดพักเป็นนาที",
+  "Script for the pause": "สคริปต์สำหรับหยุดพัก",
+  "Only for AdGuard Home, which has no pause of its own": "เฉพาะ AdGuard Home ซึ่งไม่มีการหยุดพักในตัว",
+  "Further switches": "สวิตช์อื่น",
+  "Choose entities yourself": "เลือกเอนทิตีเอง",
+  "Queries": "คำขอ",
+  "Blocked": "ถูกบล็อก",
+  "Share blocked": "สัดส่วนที่ถูกบล็อก",
+  "Response time": "เวลาตอบสนอง",
+  "DNS filter": "ตัวกรอง DNS",
+  "Protection is on": "การป้องกันเปิดอยู่",
+  "Protection is off": "การป้องกันปิดอยู่",
+  "not available": "ใช้งานไม่ได้",
+  "Pause for {0} minutes": "หยุดพัก {0} นาที",
+  "Switch off": "ปิด",
+  "Switch on": "เปิด",
+  "Last 24 hours": "24 ชั่วโมงล่าสุด",
+  "Loading …": "กำลังโหลด …"
+}

@@ -1,0 +1,23 @@
+{
+  "Switch of the DNS filter": "Διακόπτης του φίλτρου DNS",
+  "Title": "Τίτλος",
+  "Compact view": "Συμπαγής προβολή",
+  "Length of the pause in minutes": "Διάρκεια παύσης σε λεπτά",
+  "Script for the pause": "Σενάριο για την παύση",
+  "Only for AdGuard Home, which has no pause of its own": "Μόνο για το AdGuard Home, που δεν έχει δική του παύση",
+  "Further switches": "Άλλοι διακόπτες",
+  "Choose entities yourself": "Επιλογή οντοτήτων χειροκίνητα",
+  "Queries": "Ερωτήματα",
+  "Blocked": "Αποκλεισμένα",
+  "Share blocked": "Ποσοστό αποκλεισμού",
+  "Response time": "Χρόνος απόκρισης",
+  "DNS filter": "Φίλτρο DNS",
+  "Protection is on": "Η προστασία είναι ενεργή",
+  "Protection is off": "Η προστασία είναι ανενεργή",
+  "not available": "μη διαθέσιμο",
+  "Pause for {0} minutes": "Παύση για {0} λεπτά",
+  "Switch off": "Απενεργοποίηση",
+  "Switch on": "Ενεργοποίηση",
+  "Last 24 hours": "Τελευταίες 24 ώρες",
+  "Loading …": "Φόρτωση …"
+}
