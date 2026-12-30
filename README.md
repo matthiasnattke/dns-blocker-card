@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matthiasnattke/dns-blocker-card/main/images/icon.png" alt="" width="96" height="96">
+</p>
+
 # DNS Blocker Card
 
 <p align="center">
