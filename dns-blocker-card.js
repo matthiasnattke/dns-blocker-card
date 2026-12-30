@@ -1,6 +1,6 @@
 /* DNS Blocker Card – AdGuard Home or Pi-hole at a glance: share of blocked queries, queries per hour, switch and pause.
    All Home Assistant languages, follows the user's language.  MIT License – see LICENSE */
-const DBC_VERSION = '1.0.0';
+const DBC_VERSION = '1.1.0';
 // English and German are built in. All other languages of Home Assistant are in dns-blocker-card-lang.js (made from translations/*.json) and are loaded when needed.
 const DBC_ALIAS = { 'es-419': 'es', gsw: 'de', nn: 'nb', no: 'nb' };
 const DBC_CODES = ['af', 'ar', 'bg', 'bn', 'bs', 'ca', 'cs', 'cy', 'da', 'el', 'eo', 'es', 'et', 'eu', 'fa', 'fi', 'fr', 'fy', 'ga', 'gl', 'he', 'hi', 'hr', 'hu', 'hy', 'id', 'is', 'it', 'ja', 'ka', 'ko', 'lb', 'lt', 'lv', 'mk', 'ml', 'ms', 'nb', 'nl', 'pl', 'pt', 'pt-BR', 'ro', 'ru', 'sk', 'sl', 'sq', 'sr', 'sr-Latn', 'sv', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh-Hans', 'zh-Hant'];
@@ -199,6 +199,6 @@ ${bars}<div class="bt">${btn}${more}</div></ha-card>`;
 }
 if (!customElements.get('dns-blocker-card')) customElements.define('dns-blocker-card', DnsBlockerCard);
 window.customCards = window.customCards || [];
-if (!window.customCards.some((c) => c.type === 'dns-blocker-card')) window.customCards.push({ type: 'dns-blocker-card', name: 'DNS Blocker Card', description: 'AdGuard Home or Pi-hole at a glance', documentationURL: 'https://github.com/matthiasnattke/dns-blocker-card', getEntitySuggestion: (h, id) => (dbcIs(h, id) ? { config: { type: 'custom:dns-blocker-card', entity: id } } : null) });
+if (!window.customCards.some((c) => c.type === 'dns-blocker-card')) window.customCards.push({ type: 'dns-blocker-card', name: 'DNS Blocker Card', description: 'AdGuard Home or Pi-hole at a glance', preview: true, documentationURL: 'https://github.com/matthiasnattke/dns-blocker-card', getEntitySuggestion: (h, id) => (dbcIs(h, id) ? { config: { type: 'custom:dns-blocker-card', entity: id } } : null) });
 console.info(`%c DNS-BLOCKER-CARD %c ${DBC_VERSION} `, 'color:#fff;background:#2e9e57;font-weight:700', 'color:#2e9e57;background:#fff');
 { const el = document.querySelector('home-assistant'); if (el && el.hass) DBC_LANG(el.hass); }
